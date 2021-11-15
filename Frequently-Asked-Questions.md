@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Which testing tools does CCS work with?
 
 Code Coverage Summary is designed for use with [Coverlet](https://github.com/coverlet-coverage/coverlet) and [gcovr](https://github.com/gcovr/gcovr) but it should work with any test framework that outputs coverage in Cobertura format including:
