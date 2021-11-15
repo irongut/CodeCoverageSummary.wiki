@@ -1,5 +1,3 @@
-# Using Code Coverage Summary
-
 ## Inputs
 
 ### `filename`
