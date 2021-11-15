@@ -6,5 +6,8 @@ Code Coverage Summary is designed for use with [Coverlet](https://github.com/cov
 
 As a Docker based action Code Coverage Summary requires a Linux runner, see [Types of Action](https://docs.github.com/en/actions/creating-actions/about-custom-actions#types-of-actions). If you need to build with a Windows or MacOS runner a workaround would be to upload the coverage file as an artifact and use a separate job with a Linux runner to generate the summary.
 
+## Contents
+
 - Using Code Coverage Summary
 - What do the coverage values mean?
+- FAQ
