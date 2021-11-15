@@ -7,6 +7,8 @@ with:
   filename: coverage/coverage.cobertura.xml
 ```
 
+Note: Do not use the action from master, always specify the version number to avoid CCS development breaking your workflow.
+
 ## Inputs
 
 ### `filename`
