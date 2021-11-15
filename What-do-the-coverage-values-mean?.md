@@ -7,6 +7,10 @@ Code Coverage Summary provides a useful set of statistics to help you improve th
 
 ## Branch Rate
 
+Branch Rate is a metric that indicates whether all branches in a codebase are exercised by tests. A branch is one of the possible execution paths the code can take after a decision statement — e.g. an if statement — gets evaluated.
+
+Branch Rate is an important metric that can help a team or organization assess whether an application has been tested to completion. A low branch rate shows that there are scenarios in the application lacking testing. Such scenarios might contain defects that will only manifest in edge cases when the application makes it to production.
+
 
 ## Complexity
 
