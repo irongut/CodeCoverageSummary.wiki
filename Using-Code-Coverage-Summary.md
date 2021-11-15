@@ -1,3 +1,12 @@
+## Usage
+
+```yaml
+name: Code Coverage Summary Report
+uses: irongut/CodeCoverageSummary@v1.1.0
+with:
+  filename: coverage/coverage.cobertura.xml
+```
+
 ## Inputs
 
 ### `filename`
@@ -67,15 +76,6 @@ Minimum allowed line rate is 50%
 
 ### Markdown Example
 ![image](https://user-images.githubusercontent.com/27953302/117726304-4ac1c100-b1de-11eb-8d9a-6286ba1f5523.png)
-
-## Usage
-
-```yaml
-name: Code Coverage Summary Report
-uses: irongut/CodeCoverageSummary@v1.1.0
-with:
-  filename: coverage/coverage.cobertura.xml
-```
 
 ### .Net 5 Workflow Example
 
