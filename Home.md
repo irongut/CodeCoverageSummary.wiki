@@ -8,6 +8,7 @@ As a Docker based action Code Coverage Summary requires a Linux runner, see [Typ
 
 ## Contents
 
-- Using Code Coverage Summary
+- [Using Code Coverage Summary](https://github.com/irongut/CodeCoverageSummary/wiki/Using-Code-Coverage-Summary)
 - What do the coverage values mean?
-- FAQ
+- Frequently Asked Questions
+
