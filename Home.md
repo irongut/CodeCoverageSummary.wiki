@@ -10,5 +10,5 @@ As a Docker based action Code Coverage Summary requires a Linux runner, see [Typ
 
 - [Using Code Coverage Summary](https://github.com/irongut/CodeCoverageSummary/wiki/Using-Code-Coverage-Summary)
 - [What do the coverage values mean?](https://github.com/irongut/CodeCoverageSummary/wiki/What-do-the-coverage-values-mean%3F)
-- Frequently Asked Questions
+- [Frequently Asked Questions](https://github.com/irongut/CodeCoverageSummary/wiki/Frequently-Asked-Questions)
 
