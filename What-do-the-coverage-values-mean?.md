@@ -4,6 +4,7 @@ Code Coverage Summary provides a useful set of statistics to help you improve th
 
 ## Line Rate
 
+Line Rate is similar to statement coverage. It indicates the ratio of lines exercised by tests. The difference between line rate and statement rate is that the correspondence between statements and lines isn’t always one to one. Depending on the programming language, a statement can span multiple lines and a single line could contain multiple statements.
 
 ## Branch Rate
 
