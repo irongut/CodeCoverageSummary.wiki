@@ -7,7 +7,8 @@ with:
   filename: coverage/coverage.cobertura.xml
 ```
 
-Note: Do not use the action from master, always specify the version number to avoid CCS development breaking your workflow.
+**Note: Do not use the action from master, always specify a tagged version number to avoid development breaking your workflow.**
+
 
 ## Inputs
 
@@ -16,7 +17,10 @@ Note: Do not use the action from master, always specify the version number to av
 
 Code coverage file to analyse.
 
+**v1.2.0-beta only:** A comma separated list of code coverage files to analyse.
+
 Note: Coverlet creates the coverage file in a random named directory (guid) so you need to copy it to a predictable path before running this Action, see the [.Net 5 Workflow Example](#net-5-workflow-example) below.
+
 
 ### `badge`
 
@@ -30,13 +34,28 @@ equal or greater than upper threshold (75%) | ![Code Coverage](https://img.shiel
 
 See [`thresholds`](#thresholds) to change these values.
 
+
 ### `fail_below_min`
 
 Fail the workflow if the overall Line Rate is below lower threshold - `true` or `false` (default). The default lower threshold is 50%, see [`thresholds`](#thresholds).
 
+
 ### `format`
 
 Output Format - `markdown` or `text` (default).
+
+
+### `hide_branch_rate`
+**v1.2.0-beta only**
+
+Hide Branch Rate values in the output - `true` or `false` (default).
+
+
+### `hide_complexity`
+**v1.2.0-beta only**
+
+Hide Complexity values in the output - `true` or `false` (default).
+
 
 ### `indicators`
 
@@ -50,6 +69,7 @@ equal or greater than upper threshold (75%) | ✔
 
 See [`thresholds`](#thresholds) to change these values.
 
+
 ### `output`
 
 Output Type - `console` (default), `file` or `both`.
@@ -60,9 +80,11 @@ Output Type - `console` (default), `file` or `both`.
 
 `both` will output the coverage summary to the Action log and a file as above.
 
+
 ### `thresholds`
 
 Lower and upper threshold percentages for badge and health indicators, lower threshold can also be used to fail the action. Separate the values with a space and enclose them in quotes; default `'50 75'`.
+
 
 ## Outputs
 
@@ -76,8 +98,17 @@ Summary: Line Rate = 83% (1212 / 1460), Branch Rate = 69% (262 / 378), Complexit
 Minimum allowed line rate is 50%
 ```
 
+
 ### Markdown Example
-![image](https://user-images.githubusercontent.com/27953302/117726304-4ac1c100-b1de-11eb-8d9a-6286ba1f5523.png)
+
+> ![Code Coverage](https://img.shields.io/badge/Code%20Coverage-83%25-success?style=flat)
+> 
+> Package | Line Rate | Branch Rate | Complexity | Health
+> -------- | --------- | ----------- | ---------- | ------
+> Company.Example | 83% | 69% | 671 | ✔
+> Company.Example.Library | 27% | 100% | 11 | ❌
+> **Summary** | **83%** (1212 / 1460) | **69%** (262 / 378) | 682 | ✔
+
 
 ### .Net 5 Workflow Example
 
@@ -121,8 +152,8 @@ jobs:
         filename: coverage/coverage.cobertura.xml
         badge: true
         fail_below_min: true
-        format: 'markdown'
-        output: 'both'
+        format: markdown
+        output: both
         thresholds: '70 80'
 
     - name: Add Coverage PR Comment
