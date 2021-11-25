@@ -110,7 +110,7 @@ Minimum allowed line rate is 50%
 > **Summary** | **83%** (1212 / 1460) | **69%** (262 / 378) | 682 | ✔
 
 
-### .Net 5 Workflow Example
+## .Net 5 Workflow Example
 
 ```yaml
 name: .Net 5 CI Build
