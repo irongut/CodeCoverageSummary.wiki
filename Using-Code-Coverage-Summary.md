@@ -2,12 +2,12 @@
 
 ```yaml
 name: Code Coverage Summary Report
-uses: irongut/CodeCoverageSummary@v1.1.0
+uses: irongut/CodeCoverageSummary@v1.2.0
 with:
-  filename: coverage/coverage.cobertura.xml
+  filename: coverage.cobertura.xml
 ```
 
-**Note: Do not use the action from master, always specify a tagged version number to avoid development breaking your workflow.**
+**Note: Do not use the action `@master`, always specify a tagged version number to avoid development changes breaking your workflow.**
 
 
 ## Inputs
@@ -15,11 +15,9 @@ with:
 ### `filename`
 **Required**
 
-Code coverage file to analyse.
+A comma separated list of code coverage files to analyse. If there are any spaces in a path or filename this value must be in quotes.
 
-**v1.2.0-beta only:** A comma separated list of code coverage files to analyse.
-
-Note: Coverlet creates the coverage file in a random named directory (guid) so you need to copy it to a predictable path before running this Action, see the [.Net 5 Workflow Example](#net-5-workflow-example) below.
+Note: Coverlet creates the coverage file in a random named directory (guid) so you need to copy it to a predictable path before running this Action, see the [.Net Workflow Example](https://github.com/irongut/CodeCoverageSummary/wiki/.Net-Workflow-Example).
 
 
 ### `badge`
@@ -46,13 +44,11 @@ Output Format - `markdown` or `text` (default).
 
 
 ### `hide_branch_rate`
-**v1.2.0-beta only**
 
 Hide Branch Rate values in the output - `true` or `false` (default).
 
 
 ### `hide_complexity`
-**v1.2.0-beta only**
 
 Hide Complexity values in the output - `true` or `false` (default).
 
@@ -108,4 +104,6 @@ Minimum allowed line rate is 50%
 > Company.Example | 83% | 69% | 671 | ✔
 > Company.Example.Library | 27% | 100% | 11 | ❌
 > **Summary** | **83%** (1212 / 1460) | **69%** (262 / 378) | 682 | ✔
+> 
+> _Minimum allowed line rate is `50%`_
 
