@@ -9,6 +9,7 @@ As a Docker based action Code Coverage Summary requires a Linux runner, see [Typ
 ## Contents
 
 - [Using Code Coverage Summary](https://github.com/irongut/CodeCoverageSummary/wiki/Using-Code-Coverage-Summary)
+- [.Net Workflow Example](https://github.com/irongut/CodeCoverageSummary/wiki/.Net-Workflow-Example)
 - [What do the coverage values mean?](https://github.com/irongut/CodeCoverageSummary/wiki/What-do-the-coverage-values-mean%3F)
 - [Frequently Asked Questions](https://github.com/irongut/CodeCoverageSummary/wiki/Frequently-Asked-Questions)
 
