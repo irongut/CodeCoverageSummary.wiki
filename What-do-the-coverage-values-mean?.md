@@ -13,7 +13,7 @@ Code Coverage Summary provides a useful set of metrics to help you improve the q
 
 ## Line Rate
 
-Line Rate is the ratio of the number of lines of code executed by your tests to the total number of lines of code. Line Rate is the primary coverage type for CodeCoverageSummary - it determines the coverage badge, health indicator and whether the action passes or fails.
+Line Rate is the ratio of the number of lines of code executed by your tests to the total number of lines of code. Line Rate is the primary coverage type for CCS - it determines the coverage badge, health indicator and whether the action passes or fails.
 
 
 ## Branch Rate
