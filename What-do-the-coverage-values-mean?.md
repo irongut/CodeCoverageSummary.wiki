@@ -13,14 +13,14 @@ Code Coverage Summary provides a useful set of metrics to help you improve the q
 
 ## Line Rate
 
-Line Rate is the ratio of the number of lines of code executed by your tests to the total number of lines of code. Line rate is similar to statement rate but the correspondence between statements and lines isn’t always one to one. Depending on the programming language, a statement can span multiple lines and a single line could contain multiple statements.
+Line Rate is the ratio of the number of lines of code executed by your tests to the total number of lines of code. Line Rate is the primary coverage type for CodeCoverageSummary - it determines the coverage badge, health indicator and whether the action passes or fails.
 
 
 ## Branch Rate
 
 Branch Rate is the percentage of branches in a codebase that are executed by your tests. A branch is one of the possible execution paths the code can take after a decision statement is evaluated.
 
-Branch Rate is an important metric that can help a team or organization assess whether an application has been tested to completion. A low branch rate shows that there are scenarios in the application that lack testing. Such scenarios might contain defects that will only manifest in edge cases when the application makes it into production.
+Is Branch Rate better than Line Rate? No, branch rate only measures conditionals and does not measure coverage of sequential code but it is an important metric that can help assess whether an application has been tested to completion. A low branch rate shows that there are scenarios in the application that lack testing. Such scenarios might contain defects that will only manifest in edge cases when the application makes it into production. Hence it is recommended to look at both metrics together.
 
 
 ## Complexity
