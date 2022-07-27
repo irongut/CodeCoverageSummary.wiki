@@ -1,13 +1,21 @@
 ## Which testing tools does CCS work with?
 
-Code Coverage Summary is designed for use with [Coverlet](https://github.com/coverlet-coverage/coverlet) and [gcovr](https://github.com/gcovr/gcovr) but it should work with any test framework that outputs coverage in Cobertura format including:
+Code Coverage Summary is designed for use with any test framework that outputs coverage in Cobertura XML format. It has been tested with:
 
 - [Coverlet](https://github.com/coverlet-coverage/coverlet)
 - [gcovr](https://github.com/gcovr/gcovr)
+- [simplecov](https://github.com/simplecov-ruby/simplecov) (see [compatibility guide](https://github.com/irongut/CodeCoverageSummary/wiki/Simplecov-Compatibility))
+- [simplecov-cobertura](https://github.com/dashingrocket/simplecov-cobertura) (see [compatibility guide](https://github.com/irongut/CodeCoverageSummary/wiki/Simplecov-Compatibility))
+- [MATLAB](https://uk.mathworks.com/help/matlab/ref/matlab.unittest.plugins.codecoverageplugin-class.html) (see [compatibility guide](https://github.com/irongut/CodeCoverageSummary/wiki/MATLAB-Compatibility))
+
+Other frameworks that output test coverage in Cobertura format should work including:
+
 - [coverage.py](https://coverage.readthedocs.io/en/latest/cmd.html#xml-reporting)
 - [Istanbul](https://istanbul.js.org/docs/advanced/alternative-reporters/#cobertura)
 - [Maven](https://www.mojohaus.org/cobertura-maven-plugin/)
-- [simplecov](https://github.com/colszowka/simplecov/blob/master/doc/alternate-formatters.md#simplecov-cobertura)
+
+If CCS doesn't work with your tooling please [open an issue](https://github.com/irongut/CodeCoverageSummary/issues/new) to discuss the problem.
+
 
 ## Is this Action only for Linux?
 
