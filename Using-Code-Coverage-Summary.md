@@ -2,7 +2,7 @@
 
 ```yaml
 name: Code Coverage Summary Report
-uses: irongut/CodeCoverageSummary@v1.2.0
+uses: irongut/CodeCoverageSummary@v1.3.0
 with:
   filename: coverage.cobertura.xml
 ```
@@ -15,7 +15,7 @@ with:
 ### `filename`
 **Required**
 
-A comma separated list of code coverage files to analyse. If there are any spaces in a path or filename this value must be in quotes.
+A comma separated list of code coverage files to analyse. Also supports using glob patterns to match multiple files. If there are any spaces in a path or filename this value must be in quotes.
 
 Note: Coverlet creates the coverage file in a random named directory (guid) so you need to copy it to a predictable path before running this Action, see the [.Net Workflow Example](https://github.com/irongut/CodeCoverageSummary/wiki/.Net-Workflow-Example).
 
@@ -45,12 +45,12 @@ Output Format - `markdown` or `text` (default).
 
 ### `hide_branch_rate`
 
-Hide Branch Rate values in the output - `true` or `false` (default).
+Hide Branch Rate metrics in the output - `true` or `false` (default).
 
 
 ### `hide_complexity`
 
-Hide Complexity values in the output - `true` or `false` (default).
+Hide Complexity metrics in the output - `true` or `false` (default).
 
 
 ### `indicators`
