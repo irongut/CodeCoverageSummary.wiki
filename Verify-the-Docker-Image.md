@@ -23,4 +23,5 @@ In the JSON data that follows the `docker-manifest-digest` values should contain
 
 CCS Version | SHA256 Hash
 ----------- | -----------
+v1.3.0 | daebdede906ca84788b94378a1504a88d38621198d3836df24d60d6215e64a86
 v1.3.0-beta | 2f250007c6792c7e6384607ea65ac9b7911cffb81eb8b83946bad2139a3fe5d5
