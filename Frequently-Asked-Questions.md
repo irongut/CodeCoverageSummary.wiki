@@ -17,6 +17,14 @@ Other frameworks that output test coverage in Cobertura format should work inclu
 If CCS doesn't work with your tooling please [open an issue](https://github.com/irongut/CodeCoverageSummary/issues/new) to discuss the problem.
 
 
+## Where is the coverage file?
+
+Some tools, such as Coverlet, create the coverage file in a randomly named directory so you need to:
+
+- use a glob pattern to match the filename, like `coverage/**/coverage.cobertura.xml`
+- or, copy it to a predictable path before running the Action
+
+
 ## Is this Action only for Linux?
 
 Unfortunately as a Docker based Action, Code Coverage Summary will only work on a Linux runner. This is a GitHub Actions limitation, see [Types of Action](https://docs.github.com/en/actions/creating-actions/about-custom-actions#types-of-actions).
