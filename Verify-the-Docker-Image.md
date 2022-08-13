@@ -4,15 +4,15 @@ Code Coverage Summary uses Docker images stored on GitHub Container Registry and
 ## How to Verify the Docker Image
 
 1. Install [sigstore/cosign](https://github.com/sigstore/cosign).
-2. Run: `COSIGN_EXPERIMENTAL=1 cosign verify ghcr.io/irongut/codecoveragesummary:v1.3.0-beta`
+2. Run: `COSIGN_EXPERIMENTAL=1 cosign verify ghcr.io/irongut/codecoveragesummary:v1.3.0`
 
 Replace the version number in the command with the CCS version you want to verify.
 
 
 ```txt
-COSIGN_EXPERIMENTAL=1 cosign verify ghcr.io/irongut/codecoveragesummary:v1.3.0-beta
+COSIGN_EXPERIMENTAL=1 cosign verify ghcr.io/irongut/codecoveragesummary:v1.3.0
 
-Verification for ghcr.io/irongut/codecoveragesummary:v1.3.0-beta --
+Verification for ghcr.io/irongut/codecoveragesummary:v1.3.0 --
 The following checks were performed on each of these signatures:
   - The cosign claims were validated
   - Existence of the claims in the transparency log was verified offline
