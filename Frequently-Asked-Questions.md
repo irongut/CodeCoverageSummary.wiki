@@ -12,6 +12,7 @@ Other frameworks that output test coverage in Cobertura format should work inclu
 
 - [coverage.py](https://coverage.readthedocs.io/en/latest/cmd.html#xml-reporting)
 - [Istanbul](https://istanbul.js.org/docs/advanced/alternative-reporters/#cobertura)
+- [Jest](https://jestjs.io/)
 - [Maven](https://www.mojohaus.org/cobertura-maven-plugin/)
 
 If CCS doesn't work with your tooling please [open an issue](https://github.com/irongut/CodeCoverageSummary/issues/new) to discuss the problem.
